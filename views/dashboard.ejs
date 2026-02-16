@@ -2,9 +2,21 @@
 <html>
 <head>
   <title>Hire Sense - Dashboard</title>
+  <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-  <h2>Welcome to Hire Sense Dashboard 🎉</h2>
-  <a href="/logout">Logout</a>
+
+  <div class="container">
+
+    <div class="logo">
+      <img src="/logo.JPG" alt="Hire Sense Logo">
+    </div>
+
+    <h2>Welcome, <%= user.name %> 🎉</h2>
+
+    <a href="/logout" class="logout-btn">Logout</a>
+
+  </div>
+
 </body>
 </html>
